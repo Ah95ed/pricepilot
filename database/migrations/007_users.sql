@@ -1,0 +1,3 @@
+-- Migration 007: user profile extensions
+-- Purpose: create auxiliary user-related tables such as favorites and user preferences if needed.
+-- Rollback: drop user extension tables in reverse order.

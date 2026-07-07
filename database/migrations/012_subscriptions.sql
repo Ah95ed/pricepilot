@@ -1,0 +1,3 @@
+-- Migration 012: subscriptions
+-- Purpose: create subscription plan and subscription tables.
+-- Rollback: drop subscription-related tables in reverse order.

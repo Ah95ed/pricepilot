@@ -1,0 +1,3 @@
+-- Migration 006: market pricing context
+-- Purpose: create the market_products table to link products to branches and pricing context.
+-- Rollback: drop market_products after removing dependent price and cart references.

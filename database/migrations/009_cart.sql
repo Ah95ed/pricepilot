@@ -1,0 +1,3 @@
+-- Migration 009: shopping cart
+-- Purpose: create cart and cart_items tables for shopping workflows.
+-- Rollback: drop cart_items first, then carts.

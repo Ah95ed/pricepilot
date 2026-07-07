@@ -1,0 +1,3 @@
+-- Migration 008: favorites
+-- Purpose: create the favorites table to store user-selected products.
+-- Rollback: drop favorites after removing user-product links.

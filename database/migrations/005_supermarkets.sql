@@ -1,0 +1,3 @@
+-- Migration 005: supermarkets and branches
+-- Purpose: create tables for supermarkets and branches.
+-- Rollback: drop branch and supermarket tables after removing linked data.

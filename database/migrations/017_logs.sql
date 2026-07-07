@@ -1,0 +1,3 @@
+-- Migration 017: logs
+-- Purpose: create audit_logs and operational logging tables.
+-- Rollback: drop log tables after removing stored audit records.

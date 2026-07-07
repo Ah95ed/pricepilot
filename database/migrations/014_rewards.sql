@@ -1,0 +1,3 @@
+-- Migration 014: rewards
+-- Purpose: create reward or loyalty-related tables if the system expands into points or benefits.
+-- Rollback: drop reward tables after removing reward balances and history.

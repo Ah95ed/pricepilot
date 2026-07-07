@@ -1,0 +1,3 @@
+-- Migration 016: statistics
+-- Purpose: create supporting tables for analytics and reporting metrics.
+-- Rollback: drop statistics-related tables after removing reported data.

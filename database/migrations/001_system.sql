@@ -1,0 +1,3 @@
+-- Migration 001: system reference data
+-- Purpose: create core reference tables for country, currency, and system settings.
+-- Rollback: drop dependent reference tables if they are unused.

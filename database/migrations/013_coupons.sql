@@ -1,0 +1,3 @@
+-- Migration 013: coupons
+-- Purpose: create coupon and coupon_usage tables for promotions.
+-- Rollback: drop coupon_usage first, then coupons.

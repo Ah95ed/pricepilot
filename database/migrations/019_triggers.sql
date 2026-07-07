@@ -1,0 +1,3 @@
+-- Migration 019: triggers
+-- Purpose: create triggers for timestamp updates, price history logging, and audit enforcement.
+-- Rollback: drop triggers after removing trigger-based automation.

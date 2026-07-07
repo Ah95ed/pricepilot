@@ -1,0 +1,3 @@
+-- Migration 010: search and discovery
+-- Purpose: create search-related or indexing support tables if the product search model grows.
+-- Rollback: drop search support tables after removing search data.

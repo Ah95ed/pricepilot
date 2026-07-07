@@ -1,0 +1,3 @@
+-- Migration 002: identity foundation
+-- Purpose: create tables for roles, permissions, and users.
+-- Rollback: drop user and role-related tables in reverse order.

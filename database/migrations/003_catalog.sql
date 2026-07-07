@@ -1,0 +1,3 @@
+-- Migration 003: catalog foundation
+-- Purpose: create category, brand, and unit tables used by the product catalog.
+-- Rollback: drop catalog-related tables after removing dependent product references.

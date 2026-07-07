@@ -1,0 +1,3 @@
+-- Migration 011: notifications
+-- Purpose: create tables for user notifications and alert delivery.
+-- Rollback: drop notification tables after removing alert records.

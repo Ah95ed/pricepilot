@@ -1,0 +1,3 @@
+-- Migration 015: price history
+-- Purpose: create the price_history table to track historical price changes.
+-- Rollback: drop price_history after removing historical price records.

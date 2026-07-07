@@ -1,0 +1,3 @@
+-- Migration 004: products
+-- Purpose: create the central products table.
+-- Rollback: drop the products table after removing dependent references.

@@ -1,0 +1,3 @@
+-- Migration 018: views
+-- Purpose: create database views for reporting and common data access patterns.
+-- Rollback: drop views after removing dependent reporting artifacts.
